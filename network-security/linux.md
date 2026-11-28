@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4308**
+**总计条目 / Total entries: 4309**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -61160,5 +61160,17 @@ Ariel Schön discovered that LibTIFF did not correctly handle parsing certain Pi
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9205-1
+
+---
+
+#### 4309. [Ubuntu] USN-9195-1: libaacs vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that libaacs did not properly check buffer bounds when resolving symbolic links in Blu-ray disc paths. If a user were tricked into opening an attacker-controlled disc directory, a local attacker could possibly use this issue to cause applications using libaacs to crash, resulting in a denial of service, or execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9195-1
 
 ---
