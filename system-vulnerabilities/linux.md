@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 3976**
+**总计条目 / Total entries: 3996**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -70790,5 +70790,325 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9195-1
+
+---
+
+#### 3977. [Ubuntu] USN-9347-1: XMedCon vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that XMedCon incorrectly handled certain DICOM files, leading to an integer underflow. If a user or automated system were tricked into opening a specially crafted DICOM file, an attacker could possibly use this issue to cause XMedCon to crash, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9347-1
+
+---
+
+#### 3978. [Ubuntu] USN-9345-1: xtrlock vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that xtrlock did not block multitouch events. A local attacker could possibly use this issue to send input to and control applications while the screen was locked.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9345-1
+
+---
+
+#### 3979. [Ubuntu] USN-9344-1: proteus vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that proteus incorrectly handled XML external entities. An attacker could possibly use this issue to obtain sensitive information. (CVE-2022-26661) It was discovered that proteus did not protect against XML entity expansion attacks when parsing XML-RPC messages. An attacker could possibly use this issue to cause proteus to consume excessive resources, leading to a denial of servi
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9344-1
+
+---
+
+#### 3980. [Ubuntu] USN-9343-1: TNEF vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Paul Dreik discovered that TNEF incorrectly handled filenames. If a user were tricked into opening a specially crafted email attachment, an attacker could possibly use this issue to write arbitrary files to the file system or cause TNEF to crash, resulting in a denial of service. (CVE-2019-18849) It was discovered that TNEF did not properly validate buffer boundaries when processing uncompressed R
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9343-1
+
+---
+
+#### 3981. [Ubuntu] USN-9342-1: TZInfo vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that TZInfo did not properly validate time zone identifiers, leading to a path traversal vulnerability. When TZInfo was used with the Ruby data source, an attacker could possibly use this issue to load unintended files and execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9342-1
+
+---
+
+#### 3982. [Ubuntu] USN-9341-1: rack-cors vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that rack-cors did not properly handle relative file paths. An attacker could possibly use this issue to access arbitrary files.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9341-1
+
+---
+
+#### 3983. [Ubuntu] USN-9340-1: Kaminari vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Kaminari incorrectly handled certain request parameters when generating pagination links. A remote attacker could possibly use this issue to inject arbitrary code into pages that contained pagination links.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9340-1
+
+---
+
+#### 3984. [Ubuntu] USN-9339-1: json-jwt vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that json-jwt did not properly verify the authentication tag when decrypting AES-GCM encrypted JSON Web Tokens. A remote attacker could possibly use this issue to forge encrypted tokens. (CVE-2018-1000539) It was discovered that json-jwt did not check the number of elements when splitting JSON Web Encryption strings. A remote attacker could possibly use this issue to cause json-j
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9339-1
+
+---
+
+#### 3985. [Ubuntu] USN-9338-1: Haml vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Haml did not properly escape the single quote character. If Haml were made to process specially crafted input, an attacker could possibly use this issue to inject arbitrary HTML attributes and perform cross-site scripting attacks.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9338-1
+
+---
+
+#### 3986. [Ubuntu] USN-9337-1: Gon gem vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Gon gem did not properly escape certain input. An attacker could possibly use this issue to perform cross-site scripting attacks.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9337-1
+
+---
+
+#### 3987. [Ubuntu] USN-9336-1: Excon vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Excon did not properly handle persistent connections that were interrupted, such as by a timeout, which could cause later requests to receive the response to an earlier request. An attacker could possibly use this issue to obtain sensitive information.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9336-1
+
+---
+
+#### 3988. [Ubuntu] USN-9335-1: python-scciclient vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that python-scciclient did not verify server certificates when making HTTPS connections. A remote attacker could possibly use this issue to perform a machine-in-the-middle attack.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9335-1
+
+---
+
+#### 3989. [Ubuntu] USN-9334-1: Bottle vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Bottle incorrectly handled certain inputs. An attacker could possibly use this issue to cache malicious requests.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9334-1
+
+---
+
+#### 3990. [Ubuntu] USN-9333-1: PHPUnit vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that PHPUnit deserialized code coverage files without validation when running PHPT tests with code coverage enabled. A local attacker able to write files where PHPUnit stores code coverage data could possibly use this issue to execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9333-1
+
+---
+
+#### 3991. [Ubuntu] USN-9332-1: Carbon vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Carbon did not properly validate locale names. If an application passed unsanitized user input as a locale and allowed users to upload files with a .php extension, a remote attacker could possibly use this issue to include arbitrary files and execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9332-1
+
+---
+
+#### 3992. [Ubuntu] USN-9331-1: Horde Mime Viewer vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Horde Mime Viewer did not properly sanitize OpenOffice documents when rendering them. If a user were tricked into viewing a specially crafted OpenOffice document, a remote attacker could possibly use this issue to perform cross-site scripting attacks.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9331-1
+
+---
+
+#### 3993. [Ubuntu] USN-9330-1: Partclone vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Partclone did not properly validate the superblock of FAT file systems, leading to a heap buffer overflow. An attacker could possibly use this issue to cause Partclone to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2016-10722) It was discovered that Partclone did not properly validate the header of image files, leading to a heap buffer o
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9330-1
+
+---
+
+#### 3994. [Ubuntu] USN-9329-1: noVNC vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that noVNC did not properly manage certain messages, resulting in the remote VNC server injecting arbitrary HTML into the noVNC web page. An attacker could use this issue to conduct cross-site scripting attacks.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9329-1
+
+---
+
+#### 3995. [Ubuntu] USN-9328-1: send vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that send did not properly sanitize user input included in redirect responses. A remote attacker could possibly use this issue to perform cross-site scripting attacks.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9328-1
+
+---
+
+#### 3996. [Ubuntu] USN-9327-1: ini vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that ini incorrectly parsed certain INI files, leading to prototype pollution. An attacker could possibly use this issue to modify the behavior of applications using ini, resulting in a denial of service, or another unspecified impact.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9327-1
 
 ---
