@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4013**
+**总计条目 / Total entries: 4033**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -71382,5 +71382,325 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9351-1
+
+---
+
+#### 4014. [Ubuntu] USN-9470-1: VTK vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that VTK incorrectly handled certain GLTF files, which could lead to buffer overflows. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use these issues to cause VTK to crash, resulting in a denial of service, or obtain sensitive information. (CVE-2025-57106, CVE-2025-57107) It was discovered that VTK incorrectly handled
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9470-1
+
+---
+
+#### 4015. [Ubuntu] USN-9469-1: ImageMagick vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that ImageMagick incorrectly handled certain images, leading to undefined behavior. An attacker could possibly use these issues to cause ImageMagick to crash, resulting in a denial of service. These issues only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2020-25675, CVE-2020-27751) It was discovered that ImageMagick incorrectly handled certain images, leading to undefine
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9469-1
+
+---
+
+#### 4016. [Ubuntu] USN-9467-1: Emacs vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Emacs incorrectly handled symbol shorthands set by files it opened. If a user were tricked into opening a specially crafted file, an attacker could possibly use this issue to execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9467-1
+
+---
+
+#### 4017. [Ubuntu] USN-9466-1: OpenSSL vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Filipe Casal discovered that OpenSSL did not correctly handle certain memory operations. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code. (CVE-2026-107493) Duc Anh Luu discovered that OpenSSL did not correctly handle queueing certain RETIRE_CONNECTION_ID frames. A remote attacker could possibly use this issue to cause a denial of service. This issue
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9466-1
+
+---
+
+#### 4018. [Ubuntu] USN-9465-1: spice-gtk vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that spice-gtk did not properly validate message sizes when demarshalling data received from a server. A malicious server, after authentication, could possibly use this issue to cause spice-gtk to crash, resulting in a denial of service, or possibly have other impacts. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2018-10873) Frediano Ziglio discovered that
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9465-1
+
+---
+
+#### 4019. [Ubuntu] USN-9464-1: Puma vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Puma did not properly limit memory usage when PROXY protocol support was enabled. A remote attacker could possibly use this issue to cause Puma to use excessive resources, leading to a denial of service. (CVE-2026-47736) It was discovered that Puma incorrectly handled PROXY protocol headers on persistent connections. A remote attacker could possibly use this issue to spoof t
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9464-1
+
+---
+
+#### 4020. [Ubuntu] USN-9463-1: Cyrus SASL vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Cyrus SASL incorrectly handled certain channel binding data during SCRAM authentication. A remote attacker could possibly use this issue to cause Cyrus SASL to crash, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9463-1
+
+---
+
+#### 4021. [Ubuntu] USN-9462-1: alsa-lib vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that ALSA did not properly validate certain configuration data. If a user or automated system were tricked into using a specially crafted ALSA configuration file, an attacker could possibly use this issue to cause ALSA to crash, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9462-1
+
+---
+
+#### 4022. [Ubuntu] USN-9461-1: ZoneMinder vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that the Apache HTTP Server configuration bundled with ZoneMinder did not properly restrict access to directories. A remote attacker could possibly use this issue to browse directories and view camera images without authentication. (CVE-2016-10140) It was discovered that ZoneMinder did not properly validate file paths supplied by users. An authenticated attacker could possibly us
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9461-1
+
+---
+
+#### 4023. [Ubuntu] USN-9460-1: xterm vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that xterm incorrectly handled certain graphics sequences when Sixel support was enabled. An attacker could possibly use this issue to cause xterm to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9460-1
+
+---
+
+#### 4024. [Ubuntu] USN-9459-1: Radare2 vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that radare2 incorrectly handled certain binary files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause radare2 to crash, resulting in a denial of service. (CVE-2017-6197) It was discovered that radare2 incorrectly handled certain DEX files. If a user or automated system were tricked into opening
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9459-1
+
+---
+
+#### 4025. [Ubuntu] USN-9458-1: PyMongo vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that PyMongo incorrectly handled malformed BSON data received from a server. A malicious server could possibly use this issue to obtain sensitive information from application memory. This issue only affected Ubuntu 14.04 LTS. (CVE-2024-5629) It was discovered that PyMongo incorrectly handled file identifiers in GridFS, which could cause them to be interpreted as query conditions.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9458-1
+
+---
+
+#### 4026. [Ubuntu] USN-9457-1: Pidgin vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Pidgin incorrectly verified TLS certificates when connecting to XMPP services. A remote attacker who could spoof DNS responses could possibly use this issue to take over an XMPP connection and obtain user credentials and communication content.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9457-1
+
+---
+
+#### 4027. [Ubuntu] USN-9456-1: Netatalk vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Netatalk incorrectly handled certain login requests. A remote attacker could possibly use this issue to cause Netatalk to crash, resulting in a denial of service, or execute arbitrary code. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. (CVE-2024-38439) Arjun Basnet discovered that Netatalk used predictable session tokens. An authenticated
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9456-1
+
+---
+
+#### 4028. [Ubuntu] USN-9455-1: mpv vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that mpv incorrectly handled certain URLs provided by web pages. A remote attacker could possibly use this issue to execute arbitrary code. This issue only affected Ubuntu 16.04 LTS. (CVE-2018-6360) It was discovered that mpv incorrectly handled certain playlist files. If a user were tricked into opening a specially crafted playlist, an attacker could possibly use this issue to e
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9455-1
+
+---
+
+#### 4029. [Ubuntu] USN-9454-1: Mercurial vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Mercurial incorrectly handled certain requests in its web interface. A remote attacker could possibly use this issue to perform cross-site scripting attacks.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9454-1
+
+---
+
+#### 4030. [Ubuntu] USN-9453-1: lldpd vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Jonas Rudloff discovered that lldpd incorrectly handled memory when processing certain optional LLDP fields. A remote attacker could possibly use this issue to cause lldpd to use excessive resources, leading to a denial of service. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2020-27827) It was discovered that lldpd incorrectly handled certain SONMP packe
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9453-1
+
+---
+
+#### 4031. [Ubuntu] USN-9452-1: SDL_image vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that SDL_image did not properly handle certain XCF image files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to execute arbitrary code. This issue only affected Ubuntu 16.04 LTS. (CVE-2018-3977) It was discovered that SDL_image did not properly handle certain PCX image files. If a user or automated sys
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9452-1
+
+---
+
+#### 4032. [Ubuntu] USN-9451-1: NASM vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that NASM incorrectly handled segment definitions when generating IEEE object output, leading to a NULL pointer dereference. An attacker could possibly use this issue to cause NASM to crash, resulting in a denial of service. This issue only affected Ubuntu 22.04 LTS. (CVE-2020-21528) It was discovered that NASM did not properly handle relocations for which no suitable symbol coul
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9451-1
+
+---
+
+#### 4033. [Ubuntu] USN-9450-1: matio vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that matio did not properly manage memory when processing certain MAT files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause matio to use excessive resources, leading to a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. (CVE-2022-1515) It was
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9450-1
 
 ---

@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4349**
+**总计条目 / Total entries: 4352**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -61652,5 +61652,41 @@ It was discovered that ADMesh incorrectly handled memory when removing degenerat
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9348-1
+
+---
+
+#### 4350. [Ubuntu] USN-9470-1: VTK vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that VTK incorrectly handled certain GLTF files, which could lead to buffer overflows. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use these issues to cause VTK to crash, resulting in a denial of service, or obtain sensitive information. (CVE-2025-57106, CVE-2025-57107) It was discovered that VTK incorrectly handled
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9470-1
+
+---
+
+#### 4351. [Ubuntu] USN-9469-1: ImageMagick vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that ImageMagick incorrectly handled certain images, leading to undefined behavior. An attacker could possibly use these issues to cause ImageMagick to crash, resulting in a denial of service. These issues only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2020-25675, CVE-2020-27751) It was discovered that ImageMagick incorrectly handled certain images, leading to undefine
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9469-1
+
+---
+
+#### 4352. [Ubuntu] USN-9467-1: Emacs vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Emacs incorrectly handled symbol shorthands set by files it opened. If a user were tricked into opening a specially crafted file, an attacker could possibly use this issue to execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9467-1
 
 ---
