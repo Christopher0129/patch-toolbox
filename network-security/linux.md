@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4352**
+**总计条目 / Total entries: 4369**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -61688,5 +61688,209 @@ It was discovered that Emacs incorrectly handled symbol shorthands set by files 
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9467-1
+
+---
+
+#### 4353. [Ubuntu] USN-9527-1: rsyslog vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Rainer Gerhards discovered that rsyslog did not correctly handle sanitizing certain log messages. An attacker could possibly use this issue to perform log injections. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 26.04 LTS and Ubuntu 26.10. (GHSA-3w8v-2pjp-5r8p) It was discovered that rsyslog did not correctly handle sanit
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9527-1
+
+---
+
+#### 4354. [Ubuntu] USN-9526-1: libwebp vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that libwebp incorrectly handled memory when reading certain image files. If a user or automated system were tricked into opening a specially crafted image file, a remote attacker could use this issue to cause libwebp to consume excessive amounts of memory, resulting in a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9526-1
+
+---
+
+#### 4355. [Ubuntu] USN-9525-1: YubiKey Validation Server vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that YubiKey Validation Server did not properly limit the length of SQL queries in the verify endpoint. A remote attacker could possibly use this issue to cause YubiKey Validation Server to consume resources, resulting in a denial of service. (CVE-2020-10184) It was discovered that YubiKey Validation Server incorrectly handled requests to the sync endpoint. A remote attacker coul
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9525-1
+
+---
+
+#### 4356. [Ubuntu] USN-9524-1: w3m vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that w3m incorrectly handled certain HTML files. An attacker could possibly use this issue to cause w3m to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9524-1
+
+---
+
+#### 4357. [Ubuntu] USN-9523-1: Bootstrap vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Bootstrap did not properly handle the collapse data-parent attribute. An attacker could possibly use this issue to perform cross-site scripting attacks. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2018-14040) It was discovered that Bootstrap did not properly sanitize tooltip content. An attacker could possibly use this issue to perform cross-site scr
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9523-1
+
+---
+
+#### 4358. [Ubuntu] USN-9522-1: TCPDF vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that TCPDF incorrectly handled parsing certain HTML colors. An attacker could possibly use this issue to cause TCPDF to consume resources, resulting in a regular expression denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS. (CVE-2024-22640) It was discovered that TCPDF incorrectly handled parsi
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9522-1
+
+---
+
+#### 4359. [Ubuntu] USN-9521-1: Swauth vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Swauth, when used with OpenStack Swift, saved authentication tokens to a log file as part of a request URI. An attacker could possibly use this issue to bypass authentication by reusing a token from the log file.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9521-1
+
+---
+
+#### 4360. [Ubuntu] USN-9520-1: Smb4K vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Smb4K incorrectly verified arguments passed to its mount helper D-Bus service. A local attacker could possibly use this issue to gain administrator privileges. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-8849) It was discovered that Smb4K incorrectly handled argument delimiters in its mount helper. A local attacker could possibly use this issue to perform arbitrary
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9520-1
+
+---
+
+#### 4361. [Ubuntu] USN-9519-1: Scilab vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that ezXML, vendored in Scilab, incorrectly handled parsing certain XML files. An attacker could possibly use this issue to cause Scilab to crash, resulting in a denial of service. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2021-30485) It was discovered that ezXML, vendored in Scilab, incorrectly handled memory when parsing certain XML files. An attacker
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9519-1
+
+---
+
+#### 4362. [Ubuntu] USN-9518-1: Oj vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Oj incorrectly handled parsing JSON objects with very long keys in object mode. An attacker could possibly use this issue to obtain sensitive information. This issue only affected Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-54500) It was discovered that Oj incorrectly handled large indent values when dumping data. An attacker could possibly use this i
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9518-1
+
+---
+
+#### 4363. [Ubuntu] USN-9517-1: Orthanc vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Orthanc incorrectly restricted file operations available through its API. An authenticated user could possibly use this issue to overwrite arbitrary files, or execute arbitrary code. This issue only affected Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS. (CVE-2023-33466) It was discovered that Orthanc incorrectly handled HTTP Basic Authentication. An attacker coul
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9517-1
+
+---
+
+#### 4364. [Ubuntu] USN-9516-1: NSIS vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that NSIS incorrectly handled access control for an uninstaller directory. A local attacker could possibly use this issue to escalate privileges. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, and Ubuntu 22.04 LTS. (CVE-2023-37378) It was discovered that NSIS incorrectly handled the temporary plugins directory used by installers i
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9516-1
+
+---
+
+#### 4365. [Ubuntu] USN-9515-1: JSON-XS vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that JSON-XS incorrectly handled parsing certain JSON data. An attacker could possibly use this issue to cause JSON-XS to crash, resulting in a denial of service, or possibly have another unspecified impact.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9515-1
+
+---
+
+#### 4366. [Ubuntu] USN-9514-1: Eventlet vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Eventlet incorrectly handled certain requests. An attacker could possibly use this issue to bypass front-end security controls, launch targeted attacks against active site users, and poison web caches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9514-1
+
+---
+
+#### 4367. [Ubuntu] USN-9513-1: Cyrus IMAP Server vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Cyrus IMAP Server did not properly restrict access when handling the XAPPLEPUSHSERVICE command. An authenticated user could possibly use this issue to learn whether mailboxes of other users exist and receive push notifications about changes to them. This issue only affected Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, and Ubuntu 26.04 LTS. (CVE-2026-47081) It was di
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9513-1
+
+---
+
+#### 4368. [Ubuntu] USN-9512-1: Starlette vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Starlette incorrectly handled certain paths when serving static files. A remote attacker could possibly use this issue to perform directory traversal and obtain sensitive information. This issue only affected Ubuntu 22.04 LTS. (CVE-2023-29159) It was discovered that Starlette did not limit the number of form fields or files accepted when parsing multipart requests. A remote
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9512-1
+
+---
+
+#### 4369. [Ubuntu] USN-9511-1: SQLite vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that SQLite did not count common table expressions against the expression depth limit. An attacker could possibly use this issue to cause SQLite to crash, resulting in a denial of service. (CVE-2026-119371) It was discovered that SQLite incorrectly handled certain full-text search queries that used the snippet() function in the FTS3 and FTS4 extensions, leading to a use-after-fre
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9511-1
 
 ---
