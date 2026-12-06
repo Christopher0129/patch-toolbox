@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4369**
+**总计条目 / Total entries: 4372**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -61892,5 +61892,41 @@ It was discovered that SQLite did not count common table expressions against the
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9511-1
+
+---
+
+#### 4370. [Ubuntu] USN-9510-1: Loofah vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Loofah did not properly sanitize certain SVG elements when they were republished. An attacker could possibly use this issue to inject arbitrary JavaScript into sanitized output. This issue only affected Ubuntu 18.04 LTS. (CVE-2018-16468, CVE-2019-15587) It was discovered that Loofah used an inefficient regular expression when sanitizing certain SVG attributes. An attacker co
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9510-1
+
+---
+
+#### 4371. [Ubuntu] USN-9509-1: reSIProcate vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that reSIProcate did not correctly handle a large number of media connections in SDP content. A remote attacker could possibly use this issue to cause reSIProcate to consume excessive memory, leading to a denial of service. (CVE-2017-11521) It was discovered that reSIProcate did not correctly handle certain network data when TLS communication was enabled, which could lead to a bu
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9509-1
+
+---
+
+#### 4372. [Ubuntu] USN-9508-1: radsecproxy vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that radsecproxy did not correctly handle the re-encryption of certain MS-MPPE keys, which could lead to a heap-based out-of-bounds read or write. A remote attacker could possibly use this issue to cause radsecproxy to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9508-1
 
 ---
