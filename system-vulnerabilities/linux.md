@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4053**
+**总计条目 / Total entries: 4074**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -72022,5 +72022,341 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9508-1
+
+---
+
+#### 4054. [Ubuntu] USN-9528-1: Redis vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Redis did not correctly handle limiting the buffer size of certain clients. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 22.04 LTS and Ubuntu 24.04 LTS. (CVE-2025-21605) Simcha Kosman discovered that Redis did not correctly handle parsing long file paths. An attacker could possibly use this issue to cause a denial of
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9528-1
+
+---
+
+#### 4055. [Ubuntu] USN-9726-1: Manila vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Manila incorrectly applied policy controls when handling operations on public shares. An authenticated user could possibly use this issue to perform unauthorized operations on another tenant's public share, including granting or revoking access rules, exfiltrating share data via backups, manipulating export location metadata, and disclosing access credentials such as IP addr
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9726-1
+
+---
+
+#### 4056. [Ubuntu] USN-9725-1: SSSD vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that SSSD searched the entire LDAP directory tree for sudoRole objects when ldap_sudo_search_base was not configured. An attacker could possibly use this issue to inject sudo rules granting root privileges. (CVE-2026-14474) It was discovered that SSSD's AD GPO provider did not sanitize ".." sequences in the gPCFileSysPath LDAP attribute. An attacker could possibly use this issue
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9725-1
+
+---
+
+#### 4057. [Ubuntu] USN-9723-1: Git LFS vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Git LFS incorrectly parsed certain Git configuration values defined for a submodule. A malicious repository could possibly use this issue to execute arbitrary commands or binaries while fetching or adding objects. (CVE-2026-105802) It was discovered that Git LFS incorrectly filtered the options permitted in a repository .lfsconfig file. A malicious repository could possibly
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9723-1
+
+---
+
+#### 4058. [Ubuntu] USN-9722-1: OpenJPEG vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that OpenJPEG did not properly handle images with an empty resolution level when encoding them, resulting in an out-of-bounds read and write. An attacker could possibly use this issue to cause OpenJPEG to crash, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9722-1
+
+---
+
+#### 4059. [Ubuntu] USN-9721-1: Qt, Qt6Base, Qt5Compat vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Qt incorrectly handled deeply nested XML documents when serializing them. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 18.04 LTS and Ubuntu 20.04 LTS. (CVE-2026-11573) Marc Mutz discovered that Qt incorrectly handled deeply nested XML documents during parsing. An attacker could possibly use this issue to cause a deni
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9721-1
+
+---
+
+#### 4060. [Ubuntu] USN-9720-1: Expat vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Expat could use insufficient entropy when generating hash salt values if it received fewer random bytes than requested from the system. An attacker could possibly use this issue with a crafted XML document to trigger hash flooding and cause Expat to consume resources, leading to a denial of service. This issue only affected Ubuntu 22.04 LTS. (CVE-2026-139881) It was discover
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9720-1
+
+---
+
+#### 4061. [Ubuntu] USN-9719-1: HarfBuzz vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+JungWoo Park, WooJin Won, HyunYeong Yoo, and Junseo Bae discovered that HarfBuzz did not properly handle a memory allocation failure when subsetting fonts. This could cause applications using HarfBuzz to crash, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9719-1
+
+---
+
+#### 4062. [Ubuntu] USN-9718-1: ncurses vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+USN-6684-1 fixed a vulnerability in ncurses for Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, and Ubuntu 18.04 LTS. This update provides the corresponding update for Ubuntu 22.04 LTS. Ziqiao Kong discovered that ncurses incorrectly handled extended capabilities when parsing certain terminfo entries. A local attacker could possibly use this issue to cause ncurses to crash, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9718-1
+
+---
+
+#### 4063. [Ubuntu] USN-9717-1: ZZIPlib vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that ZZIPlib leaked memory when parsing the central directory of certain ZIP archives. If a user or an automated system were tricked into opening a specially crafted ZIP archive, an attacker could possibly use this issue to cause ZZIPlib to consume excessive memory, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9717-1
+
+---
+
+#### 4064. [Ubuntu] USN-9716-1: zlib vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that zlib incorrectly handled pointer arithmetic. An attacker could possibly use this issue to cause zlib to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2016-9840, CVE-2016-9841) It was discovered that zlib incorrectly handled left shifts of negative integers. An attacker could possibly use this issue to cause zlib to crash, resulting in a de
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9716-1
+
+---
+
+#### 4065. [Ubuntu] USN-9715-1: OpenZFS vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that the OpenZFS sharenfs feature incorrectly handled IPv6 address data. This could result in IPv6 restrictions not being applied, allowing unintended hosts to access NFS shares. (CVE-2013-20001) It was discovered that OpenZFS incorrectly reported holes in files that had recently been modified. Under certain circumstances, applications copying files could replace file contents wi
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9715-1
+
+---
+
+#### 4066. [Ubuntu] USN-9714-1: xrdp vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that xrdp did not verify the MAC signatures of encrypted packets when using the Classic RDP Security layer. An attacker in a machine-in-the-middle position could possibly use this issue to modify network traffic without detection. (CVE-2026-32105) It was discovered that the xrdp session manager did not properly handle errors when dropping privileges. A local attacker could possib
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9714-1
+
+---
+
+#### 4067. [Ubuntu] USN-9713-1: wpa_supplicant and hostapd vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Nicolas Massaviol and Jonathan Brossard discovered that hostapd used an unseeded random number generator when generating tokens for EAP-pwd authentication. A remote attacker could possibly use this issue to predict these tokens, weakening the security of EAP-pwd authentication.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9713-1
+
+---
+
+#### 4068. [Ubuntu] USN-9712-1: wolfSSL vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that wolfSSL did not properly check the digest size and signature algorithm when verifying certificate signatures. An attacker could possibly use this issue to bypass certificate signature verification. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2026-5194) It was discovered that wolfSSL did not enfor
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9712-1
+
+---
+
+#### 4069. [Ubuntu] USN-9711-1: Waitress vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Waitress accepted a single LF character as a line terminator in HTTP requests. When Waitress was used behind a proxy server that parsed these requests differently, a remote attacker could possibly use this issue to perform HTTP request smuggling attacks. (CVE-2019-16785) It was discovered that Waitress incorrectly handled a Transfer-Encoding header that listed more than one
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9711-1
+
+---
+
+#### 4070. [Ubuntu] USN-9710-1: ViewVC vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that ViewVC did not properly escape the paths of changed files when displaying a revision. An attacker with commit access to a Subversion repository could possibly use this issue to perform cross-site scripting attacks. (CVE-2023-22456) It was discovered that ViewVC did not properly escape the paths that changed files were copied from when displaying a revision. An attacker with
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9710-1
+
+---
+
+#### 4071. [Ubuntu] USN-9709-1: Varnish vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Varnish did not close HTTP/1 connections when it failed to discard a request body. A remote attacker could possibly use this issue to perform HTTP request smuggling attacks. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2022-23959) It was discovered that Varnish did not properly account for HTTP/2 streams that it reset in response to client-triggered e
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9709-1
+
+---
+
+#### 4072. [Ubuntu] USN-9708-1: usbmuxd vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that usbmuxd incorrectly handled certain paths received with the SavePairRecord command. A local attacker could possibly use this issue to delete and write files named *.plist in arbitrary locations.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9708-1
+
+---
+
+#### 4073. [Ubuntu] USN-9707-1: UPX vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that UPX incorrectly handled certain TMT executables when packing them, leading to a heap-based buffer overflow. If a user or automated system were tricked into packing a specially crafted file, an attacker could possibly use this issue to cause UPX to crash, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9707-1
+
+---
+
+#### 4074. [Ubuntu] USN-9706-1: Undertow vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Undertow accepted carriage return characters as the end of HTTP header blocks. When Undertow was used behind certain proxy servers, a remote attacker could possibly use this issue to perform HTTP request smuggling attacks. (CVE-2026-28367) It was discovered that Undertow parsed certain HTTP header names differently than upstream proxies. A remote attacker could possibly use
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9706-1
 
 ---
