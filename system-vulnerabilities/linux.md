@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4074**
+**总计条目 / Total entries: 4094**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -72358,5 +72358,325 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9706-1
+
+---
+
+#### 4075. [Ubuntu] USN-9753-1: CUPS vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Ariel Silver discovered that CUPS incorrectly handled username comparisons during authorization checks. A local attacker could possibly use this issue to gain unauthorized access to restricted operations. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-27447) Asim Viladi Oglu Manizada discovered that CUPS incorrectly handled notify- recipient-uri values
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9753-1
+
+---
+
+#### 4076. [Ubuntu] USN-9752-1: libheif vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that libheif incorrectly handled memory when processing HEIF image sequences. An attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-142494) It was discovered that libheif incorrectly handled crafted HEIF files, allowing excessive CPU and memory consumption. An attacker could possibly use this issue to cause a
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9752-1
+
+---
+
+#### 4077. [Ubuntu] USN-9751-1: GDCM vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9751-1
+
+---
+
+#### 4078. [Ubuntu] USN-9750-1: GLib vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Krzesimir Nowak discovered that GLib incorrectly handled certain large buffers. A remote attacker could possibly use this issue to cause applications linked to GLib to crash, resulting in a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 14.04 LTS. (CVE-2021-27218) Kevin Backhouse discovered that GLib incorrectly handled certain memory allocations. A remote a
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9750-1
+
+---
+
+#### 4079. [Ubuntu] USN-9749-1: Suricata vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Suricata incorrectly handled ICMPv4 error packets received as the first packet of a flow. A remote attacker could possibly use this issue to bypass detection. This issue only affected Ubuntu 16.04 LTS. (CVE-2016-10728) It was discovered that Suricata did not check the IP protocol when matching IPv4 fragments during reassembly. A remote attacker could possibly use this issue
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9749-1
+
+---
+
+#### 4080. [Ubuntu] USN-9748-1: strongSwan vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Xu Biang discovered that the strongSwan client incorrectly handled EAP-MSCHAPv2 failure requests. If a user or automated system were tricked into connecting to a malicious server, a remote attacker could possibly use this issue to cause strongSwan to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2025-62291) Kazuma Matsumoto discovered that strongSwan incorrectly
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9748-1
+
+---
+
+#### 4081. [Ubuntu] USN-9747-1: Salt vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Salt incorrectly created certificates with weak file permissions. A local attacker could possibly use this issue to obtain sensitive information. This issue only affected Ubuntu 14.04 LTS. (CVE-2020-17490) It was discovered that Salt incorrectly handled crafted paths in the file client cache. An attacker in control of the source and source hash URLs could possibly use this i
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9747-1
+
+---
+
+#### 4082. [Ubuntu] USN-9746-1: Redmine vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Redmine did not properly sanitize certain links in Textile and Markdown formatted text, and in project homepages. A remote attacker could possibly use this issue to perform cross-site scripting attacks. This issue only affected Ubuntu 16.04 LTS. (CVE-2016-10515) It was discovered that Redmine did not properly escape the values of multi-value custom fields when rendering issu
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9746-1
+
+---
+
+#### 4083. [Ubuntu] USN-9745-1: rdesktop vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Eyal Itkin discovered that rdesktop incorrectly handled certain device redirection messages, which could lead to an out-of-bounds read. A malicious RDP server could possibly use this issue to obtain sensitive information. (CVE-2018-8791) Eyal Itkin discovered that rdesktop incorrectly handled the version field of certain CredSSP messages, which could lead to an out-of-bounds read. A malicious RDP
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9745-1
+
+---
+
+#### 4084. [Ubuntu] USN-9744-1: Prosody vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Prosody incorrectly handled certain stream errors that contained text nodes. A remote attacker could possibly use this issue to cause Prosody to crash, resulting in a denial of service. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-18265) It was discovered that Prosody incorrectly validated the virtual host associated with a user session across stream restarts. A remo
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9744-1
+
+---
+
+#### 4085. [Ubuntu] USN-9743-1: Libav vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Libav incorrectly handled certain H.264 video files, which could lead to an out-of-bounds read. An attacker could possibly use this issue to cause Libav to crash, resulting in a denial of service, or obtain sensitive information. (CVE-2017-7208) It was discovered that Libav incorrectly handled certain DFA video files with odd frame dimensions, which could lead to a heap-base
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9743-1
+
+---
+
+#### 4086. [Ubuntu] USN-9742-1: mod_auth_openidc vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that mod_auth_openidc did not properly validate post-logout redirect URLs. A remote attacker could possibly use this issue to redirect users to malicious websites. This issue only affected Ubuntu 16.04 LTS and Ubuntu 18.04 LTS. (CVE-2019-14857) It was discovered that mod_auth_openidc did not properly sanitize certain parameters in session management requests. A remote attacker co
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9742-1
+
+---
+
+#### 4087. [Ubuntu] USN-9741-1: OpenStack Keystone vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that OpenStack Keystone incorrectly handled EC2 credentials. An authenticated attacker could possibly use these issues to create EC2 credentials with escalated permissions or to impersonate other users, leading to privilege escalation. These issues only affected Ubuntu 16.04 LTS. (CVE-2020-12689, CVE-2020-12691) It was discovered that OpenStack Keystone did not check the timestam
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9741-1
+
+---
+
+#### 4088. [Ubuntu] USN-9740-1: GStreamer Bad Plugins vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Hanno Böck discovered that GStreamer Bad Plugins incorrectly handled the codec data of certain H.264 and H.265 video streams, which could lead to an out-of-bounds read. An attacker could possibly use this issue to cause GStreamer Bad Plugins to crash, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2016-9809) Hanno Böck discovered that GStream
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9740-1
+
+---
+
+#### 4089. [Ubuntu] USN-9739-1: Exempi vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Exempi incorrectly handled certain ID3 frames in audio files, which could lead to an out-of-bounds read. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to cause Exempi to crash, resulting in a denial of service. (CVE-2020-18651) It was discovered that Exempi incorrectly handled certain WebP images,
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9739-1
+
+---
+
+#### 4090. [Ubuntu] USN-9738-1: EDK II vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Marc Beatove discovered that EDK II did not properly validate GPT partition tables when performing measured boot with a TPM 2.0 device, which could lead to a heap-based buffer overflow. An attacker could possibly use this issue to cause a denial of service, or possibly execute arbitrary code. USN-6638-1 incorrectly listed this issue as fixed in Ubuntu 20.04 LTS. This issue only affected Ubuntu 20.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9738-1
+
+---
+
+#### 4091. [Ubuntu] USN-9737-1: Drupal vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Daniel F. Kudwien, Rodionov Igor, Ryan Szrama, and Roman Zimmermann discovered that Drupal did not properly isolate the cached form data of different anonymous users. A remote attacker could possibly use this issue to obtain sensitive information. This issue only affected Ubuntu 14.04 LTS. (CVE-2014-2983) It was discovered that the multisite feature in Drupal incorrectly handled certain HTTP Host
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9737-1
+
+---
+
+#### 4092. [Ubuntu] USN-9736-1: Docker vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Docker did not prevent containers from sending IPv6 router advertisements to the host. An attacker in a container with the CAP_NET_RAW capability could possibly use this issue to spoof external IPv6 hosts, obtain sensitive information, or cause a denial of service. This issue only affected Ubuntu 16.04 LTS. (CVE-2020-13401) It was discovered that Docker incorrectly handled f
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9736-1
+
+---
+
+#### 4093. [Ubuntu] USN-9735-1: ClamAV vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that ClamAV incorrectly handled certain PDF files. A remote attacker could possibly use this issue to cause ClamAV to crash, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS. (CVE-2024-20505) It was discovered that ClamAV did not check if its log file had been replaced with a symbolic link. A local attacker could possibly use this issue to cause ClamAV
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9735-1
+
+---
+
+#### 4094. [Ubuntu] USN-9734-1: calibre vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that calibre used an inefficient regular expression when preprocessing HTML. If a user or automated system were tricked into converting a specially crafted file, an attacker could possibly use this issue to cause calibre to consume excessive resources, leading to a denial of service. This issue only affected Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2021-4468
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9734-1
 
 ---
