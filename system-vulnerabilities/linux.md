@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4109**
+**总计条目 / Total entries: 4111**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -72918,5 +72918,37 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9765-1
+
+---
+
+#### 4110. [Ubuntu] USN-9787-1: GCC vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9787-1
+
+---
+
+#### 4111. [Ubuntu] USN-9783-1: GNU patch vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle certain malformed hunks when parsing patch files, leading to a NULL pointer dereference. An attacker could possibly use this issue to cause GNU patch to crash, resulting in a denial of service. (CVE-2026-56288) Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle hun
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9783-1
 
 ---

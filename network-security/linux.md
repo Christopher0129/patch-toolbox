@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4423**
+**总计条目 / Total entries: 4424**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -62540,5 +62540,17 @@ Several security issues were discovered in the Linux kernel. An attacker could p
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9765-1
+
+---
+
+#### 4424. [Ubuntu] USN-9783-1: GNU patch vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle certain malformed hunks when parsing patch files, leading to a NULL pointer dereference. An attacker could possibly use this issue to cause GNU patch to crash, resulting in a denial of service. (CVE-2026-56288) Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not properly handle hun
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9783-1
 
 ---
