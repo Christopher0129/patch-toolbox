@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4424**
+**总计条目 / Total entries: 4425**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -62552,5 +62552,17 @@ Michal Majchrowicz and Marcin Wyczechowski discovered that GNU patch did not pro
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9783-1
+
+---
+
+#### 4425. [Ubuntu] USN-9787-1: GCC vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that GCC incorrectly handled certain memory operations in libstdc++. An attacker could use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9787-1
 
 ---
