@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4111**
+**总计条目 / Total entries: 4121**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -72950,5 +72950,165 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9783-1
+
+---
+
+#### 4112. [Ubuntu] USN-9800-1: uutils coreutils vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that the id utility in uutils coreutils incorrectly reported group information when the real and effective group IDs differed. A local attacker could possibly use this issue to cause incorrect access control decisions in scripts that relied on this output. (CVE-2026-35370) It was discovered that the id utility in uutils coreutils incorrectly displayed effective user information i
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9800-1
+
+---
+
+#### 4113. [Ubuntu] USN-9799-1: OpenCV vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Pu Cheng discovered that OpenCV incorrectly handled certain malformed YAML files. An attacker could possibly use this issue to cause OpenCV to enter an infinite loop, resulting in a denial of service. (CVE-2026-135290) Savya Sanchi Sharma, Madan Mohan Manokar, and Pu Cheng discovered that OpenCV incorrectly handled grayscale frames when encoding MJPEG video, resulting in an out-of-bounds read. An
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9799-1
+
+---
+
+#### 4114. [Ubuntu] USN-9798-1: WavPack vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that WavPack did not correctly validate audio data lengths when encoding certain files. If a user were tricked into encoding a specially crafted audio file, an attacker could possibly use this issue to crash WavPack, resulting in a denial of service. (CVE-2021-44269) It was discovered that WavPack incorrectly handled malformed files during decompression. If a user were tricked in
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9798-1
+
+---
+
+#### 4115. [Ubuntu] USN-9797-1: Puppet vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Puppet forwarded HTTP credentials when following redirects to a different host. An attacker could possibly use this issue to obtain credentials intended for another server. (CVE-2021-27023) It was discovered that Puppet incorrectly processed data in reports submitted by agents. An attacker with a trusted agent certificate could possibly use this issue to execute arbitrary co
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9797-1
+
+---
+
+#### 4116. [Ubuntu] USN-9796-1: nginx vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that nginx could repeatedly retry a stalled write when TLS 1.3 early data was enabled. A remote attacker could possibly use this issue to make a worker process consume excessive CPU time, resulting in a denial of service. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-132779) Sagi Tzadik discovered that nginx could free a request while it was still in u
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9796-1
+
+---
+
+#### 4117. [Ubuntu] USN-9795-1: Mbed TLS vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Tanish Saxena and Hila Cohen discovered that Mbed TLS did not limit the work required to read an encrypted private key. An attacker could possibly use this issue to make an application consume excessive CPU time, resulting in a denial of service. (CVE-2026-50582) Saikumar Andure discovered that Mbed TLS incorrectly matched wildcard DNS names in certificates against other types of identifiers. An a
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9795-1
+
+---
+
+#### 4118. [Ubuntu] USN-9794-1: GNU binutils vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that the gprofng profiler in GNU binutils created temporary directories insecurely. A local attacker could possibly use this issue to overwrite files that another user running the profiler had permission to modify.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9794-1
+
+---
+
+#### 4119. [Ubuntu] USN-9793-1: GCC vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that GCC incorrectly handled integer overflow in the aligned operator new implementation in libstdc++. An attacker could possibly use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9793-1
+
+---
+
+#### 4120. [Ubuntu] USN-9792-1: Pango vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Pango incorrectly handled attribute-based break tailoring in text layout. An attacker could possibly use this issue to cause an out-of-bounds write, resulting in a crash or memory corruption. (CVE-2026-147322) It was discovered that Pango incorrectly collected HarfBuzz features for text with letter-spacing attributes. An attacker could possibly use this issue to cause a stac
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9792-1
+
+---
+
+#### 4121. [Ubuntu] USN-9791-1: Samba vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that the Samba LDAP server incorrectly handled an extended response sent by an unauthenticated client as its first message. A remote attacker could possibly use this issue to cause Samba to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 20.04 LTS and Ubuntu 22.04 LTS.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9791-1
 
 ---

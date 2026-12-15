@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4425**
+**总计条目 / Total entries: 4427**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -62564,5 +62564,29 @@ It was discovered that GCC incorrectly handled certain memory operations in libs
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9787-1
+
+---
+
+#### 4426. [Ubuntu] USN-9793-1: GCC vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that GCC incorrectly handled integer overflow in the aligned operator new implementation in libstdc++. An attacker could possibly use this issue to cause GCC to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9793-1
+
+---
+
+#### 4427. [Ubuntu] USN-9791-1: Samba vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that the Samba LDAP server incorrectly handled an extended response sent by an unauthenticated client as its first message. A remote attacker could possibly use this issue to cause Samba to crash, resulting in a denial of service. This issue was only addressed in Ubuntu 20.04 LTS and Ubuntu 22.04 LTS.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9791-1
 
 ---
