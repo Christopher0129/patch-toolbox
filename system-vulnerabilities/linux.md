@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4121**
+**总计条目 / Total entries: 4130**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -73110,5 +73110,149 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9791-1
+
+---
+
+#### 4122. [Ubuntu] USN-9807-1: xdg-dbus-proxy vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that xdg-dbus-proxy incorrectly filtered D-Bus broadcast messages, bypassing configured path, interface, and member restrictions. A local attacker could possibly use this issue to intercept broadcast signals and obtain sensitive information. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-93676) It was discovered that xdg-dbus-proxy incorrectly implemented message filtering,
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9807-1
+
+---
+
+#### 4123. [Ubuntu] USN-9805-1: UnRAR vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that UnRAR incorrectly handled symbolic links when extracting archives. If a user or automated system were tricked into extracting a specially crafted RAR archive, an attacker could possibly use this issue to bypass directory traversal protections. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-12938) It was discovered that UnRAR incorrectly handled memory when processing a
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9805-1
+
+---
+
+#### 4124. [Ubuntu] USN-9804-1: Sudo vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Sudo did not properly verify commands matched by a SHA-2 digest in sudoers rules. A local attacker with write access to such a command could possibly use this issue to replace it after the digest check and run a different command than the one allowed. This issue only affected Ubuntu 14.04 LTS. (CVE-2015-8239) It was discovered that the Sudo log server (sudo_logsrvd) did not
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9804-1
+
+---
+
+#### 4125. [Ubuntu] USN-9803-1: Lua vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that the Lua parser incorrectly handled garbage collection when processing specially crafted Lua scripts. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9803-1
+
+---
+
+#### 4126. [Ubuntu] USN-9802-1: Axis vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Axis followed HTTP redirects when retrieving remote XML documents under certain circumstances. A remote attacker could possibly use this issue to perform server-side request forgery attacks. (CVE-2019-0227) It was discovered that Axis did not properly validate certain inputs to the admin service. An attacker with access to the admin service could possibly use this issue to p
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9802-1
+
+---
+
+#### 4127. [Ubuntu] USN-9801-1: OpenRefine vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that OpenRefine did not properly restrict the URL protocols allowed when creating a project from a URL. An attacker could possibly use this issue to perform server-side request forgery attacks and obtain sensitive information.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9801-1
+
+---
+
+#### 4128. [Ubuntu] USN-9790-1: libva vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Paulino Calderon discovered that libva trusted environment settings when searching for video drivers. A local authenticated user could possibly use this issue to gain elevated privileges under certain circumstances. This issue only affected Ubuntu 22.04 LTS. (CVE-2023-39929) Haruto Kimura discovered that libva did not safely handle an environment setting used for video driver discovery. A local au
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9790-1
+
+---
+
+#### 4129. [Ubuntu] USN-9789-1: uriparser vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Joshua W. Windle discovered that uriparser incorrectly handled the lengths of very large URIs when comparing text ranges. An attacker could possibly use this issue to cause an application processing specially crafted URIs to crash, resulting in a denial of service. (CVE-2026-42371) Ilia Alshanetsky discovered that uriparser incorrectly compared certain distinct URIs. An attacker could possibly use
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9789-1
+
+---
+
+#### 4130. [Ubuntu] USN-9788-1: game-music-emu vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that game-music-emu incorrectly handled ZXAYEMUL module files with an oversized track table. An attacker could use this issue to cause an out-of-bounds read and crash applications that use the library, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9788-1
 
 ---

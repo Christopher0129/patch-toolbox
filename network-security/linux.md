@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4427**
+**总计条目 / Total entries: 4444**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -62588,5 +62588,209 @@ It was discovered that the Samba LDAP server incorrectly handled an extended res
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9791-1
+
+---
+
+#### 4428. [Ubuntu] USN-9807-1: xdg-dbus-proxy vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that xdg-dbus-proxy incorrectly filtered D-Bus broadcast messages, bypassing configured path, interface, and member restrictions. A local attacker could possibly use this issue to intercept broadcast signals and obtain sensitive information. This issue only affected Ubuntu 26.04 LTS. (CVE-2026-93676) It was discovered that xdg-dbus-proxy incorrectly implemented message filtering,
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9807-1
+
+---
+
+#### 4429. [Ubuntu] USN-9805-1: UnRAR vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that UnRAR incorrectly handled symbolic links when extracting archives. If a user or automated system were tricked into extracting a specially crafted RAR archive, an attacker could possibly use this issue to bypass directory traversal protections. This issue only affected Ubuntu 16.04 LTS. (CVE-2017-12938) It was discovered that UnRAR incorrectly handled memory when processing a
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9805-1
+
+---
+
+#### 4430. [Ubuntu] USN-9804-1: Sudo vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Sudo did not properly verify commands matched by a SHA-2 digest in sudoers rules. A local attacker with write access to such a command could possibly use this issue to replace it after the digest check and run a different command than the one allowed. This issue only affected Ubuntu 14.04 LTS. (CVE-2015-8239) It was discovered that the Sudo log server (sudo_logsrvd) did not
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9804-1
+
+---
+
+#### 4431. [Ubuntu] USN-9803-1: Lua vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that the Lua parser incorrectly handled garbage collection when processing specially crafted Lua scripts. An attacker could possibly use this issue to cause a denial of service or execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9803-1
+
+---
+
+#### 4432. [Ubuntu] USN-9802-1: Axis vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Axis followed HTTP redirects when retrieving remote XML documents under certain circumstances. A remote attacker could possibly use this issue to perform server-side request forgery attacks. (CVE-2019-0227) It was discovered that Axis did not properly validate certain inputs to the admin service. An attacker with access to the admin service could possibly use this issue to p
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9802-1
+
+---
+
+#### 4433. [Ubuntu] USN-9801-1: OpenRefine vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that OpenRefine did not properly restrict the URL protocols allowed when creating a project from a URL. An attacker could possibly use this issue to perform server-side request forgery attacks and obtain sensitive information.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9801-1
+
+---
+
+#### 4434. [Ubuntu] USN-9800-1: uutils coreutils vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that the id utility in uutils coreutils incorrectly reported group information when the real and effective group IDs differed. A local attacker could possibly use this issue to cause incorrect access control decisions in scripts that relied on this output. (CVE-2026-35370) It was discovered that the id utility in uutils coreutils incorrectly displayed effective user information i
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9800-1
+
+---
+
+#### 4435. [Ubuntu] USN-9799-1: OpenCV vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Pu Cheng discovered that OpenCV incorrectly handled certain malformed YAML files. An attacker could possibly use this issue to cause OpenCV to enter an infinite loop, resulting in a denial of service. (CVE-2026-135290) Savya Sanchi Sharma, Madan Mohan Manokar, and Pu Cheng discovered that OpenCV incorrectly handled grayscale frames when encoding MJPEG video, resulting in an out-of-bounds read. An
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9799-1
+
+---
+
+#### 4436. [Ubuntu] USN-9798-1: WavPack vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that WavPack did not correctly validate audio data lengths when encoding certain files. If a user were tricked into encoding a specially crafted audio file, an attacker could possibly use this issue to crash WavPack, resulting in a denial of service. (CVE-2021-44269) It was discovered that WavPack incorrectly handled malformed files during decompression. If a user were tricked in
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9798-1
+
+---
+
+#### 4437. [Ubuntu] USN-9797-1: Puppet vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Puppet forwarded HTTP credentials when following redirects to a different host. An attacker could possibly use this issue to obtain credentials intended for another server. (CVE-2021-27023) It was discovered that Puppet incorrectly processed data in reports submitted by agents. An attacker with a trusted agent certificate could possibly use this issue to execute arbitrary co
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9797-1
+
+---
+
+#### 4438. [Ubuntu] USN-9796-1: nginx vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that nginx could repeatedly retry a stalled write when TLS 1.3 early data was enabled. A remote attacker could possibly use this issue to make a worker process consume excessive CPU time, resulting in a denial of service. This issue only affected Ubuntu 24.04 LTS and Ubuntu 26.04 LTS. (CVE-2026-132779) Sagi Tzadik discovered that nginx could free a request while it was still in u
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9796-1
+
+---
+
+#### 4439. [Ubuntu] USN-9795-1: Mbed TLS vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Tanish Saxena and Hila Cohen discovered that Mbed TLS did not limit the work required to read an encrypted private key. An attacker could possibly use this issue to make an application consume excessive CPU time, resulting in a denial of service. (CVE-2026-50582) Saikumar Andure discovered that Mbed TLS incorrectly matched wildcard DNS names in certificates against other types of identifiers. An a
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9795-1
+
+---
+
+#### 4440. [Ubuntu] USN-9794-1: GNU binutils vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that the gprofng profiler in GNU binutils created temporary directories insecurely. A local attacker could possibly use this issue to overwrite files that another user running the profiler had permission to modify.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9794-1
+
+---
+
+#### 4441. [Ubuntu] USN-9792-1: Pango vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Pango incorrectly handled attribute-based break tailoring in text layout. An attacker could possibly use this issue to cause an out-of-bounds write, resulting in a crash or memory corruption. (CVE-2026-147322) It was discovered that Pango incorrectly collected HarfBuzz features for text with letter-spacing attributes. An attacker could possibly use this issue to cause a stac
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9792-1
+
+---
+
+#### 4442. [Ubuntu] USN-9790-1: libva vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Paulino Calderon discovered that libva trusted environment settings when searching for video drivers. A local authenticated user could possibly use this issue to gain elevated privileges under certain circumstances. This issue only affected Ubuntu 22.04 LTS. (CVE-2023-39929) Haruto Kimura discovered that libva did not safely handle an environment setting used for video driver discovery. A local au
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9790-1
+
+---
+
+#### 4443. [Ubuntu] USN-9789-1: uriparser vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Joshua W. Windle discovered that uriparser incorrectly handled the lengths of very large URIs when comparing text ranges. An attacker could possibly use this issue to cause an application processing specially crafted URIs to crash, resulting in a denial of service. (CVE-2026-42371) Ilia Alshanetsky discovered that uriparser incorrectly compared certain distinct URIs. An attacker could possibly use
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9789-1
+
+---
+
+#### 4444. [Ubuntu] USN-9788-1: game-music-emu vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that game-music-emu incorrectly handled ZXAYEMUL module files with an oversized track table. An attacker could use this issue to cause an out-of-bounds read and crash applications that use the library, resulting in a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9788-1
 
 ---
