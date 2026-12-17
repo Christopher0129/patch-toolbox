@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4444**
+**总计条目 / Total entries: 4451**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -62792,5 +62792,89 @@ It was discovered that game-music-emu incorrectly handled ZXAYEMUL module files 
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9788-1
+
+---
+
+#### 4445. [Ubuntu] USN-9813-1: uriparser vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Ilia Alshanetsky and Joshua W. Windle discovered that uriparser incorrectly calculated lengths when processing very large URI data. An attacker could possibly use this issue to cause an application processing a specially crafted URI to produce incorrect results, affecting data integrity.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9813-1
+
+---
+
+#### 4446. [Ubuntu] USN-9812-1: GDCM vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Emmanuel Tacheau discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked into opening a specially crafted file, an attacker could possibly use this issue to leak sensitive information. (CVE-2024-25569) Morgen Malinoski discovered that GDCM did not correctly handle parsing certain DICOM files. If a user or automated system were tricked i
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9812-1
+
+---
+
+#### 4447. [Ubuntu] USN-9811-1: Wget vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Wget did not remove credential headers, such as the Authorization header, when following a redirect to a different origin. A remote attacker could possibly use this issue to obtain sensitive information. (CVE-2021-31879) It was discovered that Wget incorrectly handled shorthand URLs that contained user credentials. A remote attacker could possibly use this issue to make Wget
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9811-1
+
+---
+
+#### 4448. [Ubuntu] USN-9810-1: GNU patch vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that GNU patch did not properly check file names when reverse-applying a patch that deletes a file. If a user or automated system were tricked into applying a specially crafted patch file, an attacker could possibly use this issue to create files outside of the intended working directory.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9810-1
+
+---
+
+#### 4449. [Ubuntu] USN-9809-1: Certbot update
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+The Certbot tool generated P-256 keys by default. As P-256 keys are no longer recommended and will be distrusted in the near future, this update changes the default to P-384.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9809-1
+
+---
+
+#### 4450. [Ubuntu] USN-9808-1: LibBPF vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that LibBPF incorrectly handled certain malformed BPF object files. An attacker could possibly use this issue to cause LibBPF to crash, resulting in a denial of service, or possibly execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9808-1
+
+---
+
+#### 4451. [Ubuntu] USN-9806-1: Perl vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Perl did not correctly handle malformed dates in ZIP archives. If a user or automated system were tricked into processing a specially crafted ZIP file, an attacker could possibly use this issue to cause a denial of service. This issue was only addressed in Ubuntu 26.04 LTS. (CVE-2025-15649) It was discovered that Perl's FTP client trusted the address in a server's passive mo
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9806-1
 
 ---
