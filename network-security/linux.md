@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4451**
+**总计条目 / Total entries: 4471**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -62876,5 +62876,245 @@ It was discovered that Perl did not correctly handle malformed dates in ZIP arch
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9806-1
+
+---
+
+#### 4452. [Ubuntu] USN-9880-1: Qt vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Qt did not correctly handle certain integer arithmetic when processing HTTP/2 headers. A remote attacker could possibly use this issue to cause a denial of service. This issue only affected Ubuntu 22.04 LTS. (CVE-2023-51714) It was discovered that Qt inefficiently encoded text when serializing XML documents. An attacker could possibly use this issue to cause Qt to consume ex
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9880-1
+
+---
+
+#### 4453. [Ubuntu] USN-9879-1: Qt vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Qt inefficiently encoded text when serializing XML documents. An attacker could possibly use this issue to cause Qt to consume excessive resources, leading to a denial of service. (CVE-2025-30348) It was discovered that Qt did not correctly handle certain text codec names, which could lead to an out-of-bounds read. An attacker could possibly use this issue to cause a denial
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9879-1
+
+---
+
+#### 4454. [Ubuntu] USN-9878-1: GStreamer vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that GStreamer did not limit recursion when parsing deeply nested media capability strings. A remote attacker could possibly use this issue to cause an application to crash if it processed specially crafted network data, resulting in a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9878-1
+
+---
+
+#### 4455. [Ubuntu] USN-9877-1: kdcproxy vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that kdcproxy looked up DNS SRV records to find the KDC servers of any requested realm, including realms that were not declared in its configuration. A remote attacker could possibly use this issue to perform server-side request forgery attacks. (CVE-2025-59088) It was discovered that kdcproxy did not limit the size of TCP responses from KDC servers. If kdcproxy connected to a ma
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9877-1
+
+---
+
+#### 4456. [Ubuntu] USN-9876-1: Keystone Middleware vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Nassim Abbaoui discovered that Keystone Middleware did not check that a service token supplied in the X-Service-Token header was valid before skipping application credential access rules and token bind checks. An attacker with an access-restricted application credential could possibly use this issue to bypass those restrictions and escalate privileges. In Ubuntu 18.04 LTS, this issue applied only
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9876-1
+
+---
+
+#### 4457. [Ubuntu] USN-9875-1: GNU Chess vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that GNU Chess did not properly check the length of moves it received as input. An attacker could possibly use this issue to cause GNU Chess to crash, resulting in a denial of service, or possibly execute arbitrary code. The default compiler options for affected releases should reduce the vulnerability to a denial of service. This issue only affected Ubuntu 16.04 LTS. (CVE-2015-8
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9875-1
+
+---
+
+#### 4458. [Ubuntu] USN-9874-1: Murano Client vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Kirill Zaitsev discovered that Murano Client used an unsafe YAML loader when parsing application packages and UI definitions. An attacker could possibly use this issue to execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9874-1
+
+---
+
+#### 4459. [Ubuntu] USN-9873-1: pylxd vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that pylxd did not verify server certificates when using websocket connections to run commands and receive events. A remote attacker could possibly use this issue to perform a machine-in-the-middle attack and obtain sensitive information or spoof command output.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9873-1
+
+---
+
+#### 4460. [Ubuntu] USN-9872-1: kafka-python vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that kafka-python did not properly validate the length of protocol frames received from a broker. A malicious Kafka broker could possibly use this issue to cause kafka-python to consume excessive memory or stop responding, resulting in a denial of service. (CVE-2026-10142) It was discovered that kafka-python did not limit the SCRAM iteration count sent by a broker during authenti
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9872-1
+
+---
+
+#### 4461. [Ubuntu] USN-9871-1: rtslib-fb vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that rtslib-fb incorrectly created its saved configuration file with weak file permissions. A local attacker could possibly use this issue to obtain sensitive information, such as iSCSI CHAP credentials.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9871-1
+
+---
+
+#### 4462. [Ubuntu] USN-9870-1: cookie-signature vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that cookie-signature did not compare signatures in constant time when verifying signed cookies. A remote attacker could possibly use this issue to conduct a timing attack and forge signed cookies.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9870-1
+
+---
+
+#### 4463. [Ubuntu] USN-9869-1: nvi vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that nvi incorrectly handled compiling certain large regular expressions on 32-bit systems. An attacker could possibly use this issue to cause nvi to crash, resulting in a denial of service, or execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9869-1
+
+---
+
+#### 4464. [Ubuntu] USN-9868-1: sh vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that sh did not drop supplementary groups when running a command as a different user with the _uid option. A local attacker could possibly use this issue to bypass security restrictions and gain access to restricted files.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9868-1
+
+---
+
+#### 4465. [Ubuntu] USN-9867-1: shadow vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Matko Zlatić discovered that the account management utilities in shadow incorrectly handled the --prefix and --root options. If a privileged process passed an attacker-controlled argument to one of these utilities, such as a user's real name stored by AccountsService, a local attacker could possibly use this issue to escalate privileges.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9867-1
+
+---
+
+#### 4466. [Ubuntu] USN-9866-1: pydicom vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that pydicom did not properly validate file paths referenced by DICOMDIR files. If a user or automated system were tricked into processing a specially crafted DICOMDIR file, an attacker could possibly use this issue to read, move, or delete arbitrary files outside of the DICOM File-set directory.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9866-1
+
+---
+
+#### 4467. [Ubuntu] USN-9865-1: game-music-emu vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that game-music-emu incorrectly handled AY files with an oversized track table. An attacker could possibly use this issue to cause game-music-emu to crash, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, and Ubuntu 20.04 LTS. (CVE-2026-111152) It was discovered that game-music-emu incorrectly handled NSF files that
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9865-1
+
+---
+
+#### 4468. [Ubuntu] USN-9864-1: matrix-nio vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that matrix-nio accepted forwarded room keys without checking which device had sent them. A malicious homeserver could possibly use this issue to inject room keys and impersonate other users in encrypted rooms.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9864-1
+
+---
+
+#### 4469. [Ubuntu] USN-9863-1: elfutils vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that strip from elfutils could be made to dereference invalid memory when processing certain sections without data. If a user or automated system were tricked into running strip on a specially crafted file, an attacker could possibly use this issue to cause strip to crash, resulting in a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9863-1
+
+---
+
+#### 4470. [Ubuntu] USN-9862-1: PyDrive2 vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that PyDrive2 used an unsafe YAML loader when loading its settings file, which by default is read from the current working directory. If a user or automated system were tricked into running an application that uses PyDrive2 in a directory containing a specially crafted settings file, an attacker could possibly use this issue to execute arbitrary code.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9862-1
+
+---
+
+#### 4471. [Ubuntu] USN-9861-1: wcmatch vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that wcmatch generated inefficient regular expressions when translating patterns that contained several wildcards. An attacker could possibly use this issue to cause wcmatch to use excessive resources when matching specially crafted file names, leading to a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9861-1
 
 ---
