@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4471**
+**总计条目 / Total entries: 4476**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63116,5 +63116,65 @@ It was discovered that wcmatch generated inefficient regular expressions when tr
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9861-1
+
+---
+
+#### 4472. [Ubuntu] USN-9886-1: curl vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Joshua Rogers discovered that curl could send a password from a .netrc file for the wrong account when a URL specified a username without a password. A remote attacker could possibly use this issue to obtain another user's password for the same host. This issue only affected Ubuntu 14.04 LTS, Ubuntu 16.04 LTS, Ubuntu 18.04 LTS, Ubuntu 20.04 LTS, Ubuntu 22.04 LTS, and Ubuntu 24.04 LTS. (CVE-2026-89
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9886-1
+
+---
+
+#### 4473. [Ubuntu] USN-9885-1: Samba vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Stefan Metzmacher discovered that Samba incorrectly handled SMB1 client connections. A remote attacker could possibly use this issue to downgrade connections to plaintext authentication. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS. (CVE-2016-2124) Andrew Bartlett discovered that Samba's LDAP server did not properly check access rights for deleted objects. An authenticated user c
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9885-1
+
+---
+
+#### 4474. [Ubuntu] USN-9884-1: Perl vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Perl's Storable module did not validate the length of a class name when reading serialized data. An attacker could possibly use this issue to crash an application that read specially crafted data, resulting in a denial of service. This issue only affected Ubuntu 14.04 LTS and Ubuntu 16.04 LTS among the releases covered by this notice. (CVE-2017-20230) Vincent Lefevre discove
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9884-1
+
+---
+
+#### 4475. [Ubuntu] USN-9883-1: OpenEXR vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that OpenEXR had an integer overflow when converting multi-part image files. An attacker could possibly use this issue to cause OpenEXR to crash, resulting in a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9883-1
+
+---
+
+#### 4476. [Ubuntu] USN-9882-1: ldb vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that ldb did not check whether a request had timed out while evaluating search filters, which could result in Samba not enforcing MaxQueryDuration in AD DC configurations. An attacker could possibly use this issue to cause Samba to use excessive resources, leading to a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9882-1
 
 ---

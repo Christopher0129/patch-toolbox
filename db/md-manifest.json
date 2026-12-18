@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:21:37.881982+00:00",
+  "generated_at": "2026-12-18T23:39:47.165249+00:00",
   "files": [
     {
       "path": "network-security/index.md",
@@ -8,7 +8,7 @@
     },
     {
       "path": "network-security/linux.md",
-      "size_bytes": 2574396,
+      "size_bytes": 2577153,
       "first_line": "# Linux 网络安全漏洞 | Linux Network Security"
     },
     {
@@ -28,7 +28,7 @@
     },
     {
       "path": "system-vulnerabilities/linux.md",
-      "size_bytes": 3035303,
+      "size_bytes": 3038755,
       "first_line": "# Linux 系统漏洞知识库 | Linux System Vulnerabilities"
     },
     {
@@ -63,8 +63,8 @@
     }
   ],
   "entry_counts": {
-    "network-security": 6577,
-    "system-vulnerabilities": 6666,
+    "network-security": 6582,
+    "system-vulnerabilities": 6671,
     "system-troubleshooting": 32292
   }
 }
