@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4476**
+**总计条目 / Total entries: 4478**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63176,5 +63176,29 @@ It was discovered that ldb did not check whether a request had timed out while e
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9882-1
+
+---
+
+#### 4477. [Ubuntu] USN-9888-1: PHP vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that PHP did not properly clean up temporary files when request startup failed in the CGI, FPM and LiteSpeed SAPIs. An attacker could possibly use this issue to exhaust disk space, resulting in a denial of service. (CVE-2024-8928) It was discovered that PHP incorrectly handled multibyte characters when escaping shell command arguments. An attacker could possibly use this issue to
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9888-1
+
+---
+
+#### 4478. [Ubuntu] USN-9887-1: Kerberos vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Ranas Mukminov and Bhabani Sankar Das discovered that the Kerberos KDC skipped TGS authenticator checksum validation under certain circumstances. A remote attacker who recorded a TGS request could possibly use this issue to cause the KDC to issue tickets with attacker-chosen parameters, falsify KDC log messages, or create false S4U2Proxy evidence tickets. (CVE-2026-131918) Bhabani Sankar Das disco
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9887-1
 
 ---
