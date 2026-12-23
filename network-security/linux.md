@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4479**
+**总计条目 / Total entries: 4486**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63212,5 +63212,89 @@ It was discovered that Error used an inefficient regular expression to process c
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9889-1
+
+---
+
+#### 4480. [Ubuntu] USN-9915-1: Linux kernel vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Duoming Zhou discovered race conditions in the AX.25 amateur radio protocol implementation in the Linux kernel, leading to use-after-free vulnerabilities. A local attacker could possibly use this to cause a denial of service (system crash). (CVE-2022-1205) Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update correct
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9915-1
+
+---
+
+#### 4481. [Ubuntu] USN-9913-1: Linux kernel vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - x86 architecture; - Cryptographic API; - Speakup Console Speech Driver; - GPU drivers; - Media drivers; - Network drivers; - NVME drivers; - USB Host Controller drivers; - USB Type-C Port Controll
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9913-1
+
+---
+
+#### 4482. [Ubuntu] USN-9911-1: Linux kernel (NVIDIA Tegra IGX) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Duoming Zhou discovered that the Chelsio T4/T5/T6 Ethernet driver in the Linux kernel did not properly handle device removal, leading to a use- after-free vulnerability. A privileged local attacker could use this to cause a denial of service (system crash). (CVE-2023-4133) Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. Th
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9911-1
+
+---
+
+#### 4483. [Ubuntu] USN-9910-1: Linux kernel (NVIDIA Tegra) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Duoming Zhou discovered that the Chelsio T4/T5/T6 Ethernet driver in the Linux kernel did not properly handle device removal, leading to a use- after-free vulnerability. A privileged local attacker could use this to cause a denial of service (system crash). (CVE-2023-4133) Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. Th
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9910-1
+
+---
+
+#### 4484. [Ubuntu] USN-9906-1: Linux kernel (NVIDIA) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - File systems infrastructure; - Overlay file system; - Memory management; - ARM32 architecture; - ARM64 architecture; - M68K architecture; - MIPS architecture; - PowerPC architecture; - RISC-V architecture; - S390 archi
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9906-1
+
+---
+
+#### 4485. [Ubuntu] USN-9901-1: Linux kernel vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Overlay file system; - ARM64 architecture; - MIPS architecture; - PowerPC architecture; - S390 architecture; - x86 architecture; - Block layer subsystem; - Speakup Console Speech Driver; - ACPI drivers; - Serial ATA an
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9901-1
+
+---
+
+#### 4486. [Ubuntu] USN-9899-1: Linux kernel (Azure) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Ublk userspace block driver; - File systems infrastructure; - RxRPC session sockets; - User-space API (UAPI); - ARM32 architecture; - ARM64 architecture; - M68K architecture; - MIPS architecture; - PowerPC architecture
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9899-1
 
 ---
