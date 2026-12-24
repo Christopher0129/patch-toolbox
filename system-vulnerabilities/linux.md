@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4173**
+**总计条目 / Total entries: 4181**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -73942,5 +73942,133 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9896-1
+
+---
+
+#### 4174. [Ubuntu] USN-9925-1: Expat vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Expat incorrectly shared element declaration state between a parser and its external entity subparsers. An attacker could use this issue to craft a malicious XML document that causes an out-of-bounds write, resulting in a denial of service.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9925-1
+
+---
+
+#### 4175. [Ubuntu] USN-9924-1: PHP vulnerability
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that PHP did not properly discard unread HTTP request body data before reusing persistent connections in PHP-FPM or LSAPI. An attacker could possibly use this issue to inject forged requests, bypass access restrictions, or execute arbitrary code.
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9924-1
+
+---
+
+#### 4176. [Ubuntu] USN-9923-1: GNU C Library vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that the GNU C Library catopen function incorrectly handled the LANG environment variable. An attacker could possibly use this issue to make an affected program load a specially crafted message catalog and crash or execute arbitrary code. (CVE-2026-146837) It was discovered that the GNU C Library incorrectly specified MB_CUR_MAX for the CP1255 and CP1258 character sets. An attack
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9923-1
+
+---
+
+#### 4177. [Ubuntu] USN-9922-1: Linux kernel (NVIDIA Tegra) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Multiple devices driver; - File systems infrastructure; - Overlay file system; - Memory management; - eXpress Data Path; - ARM32 architecture; - ARM64 architecture; - M68K architecture; - MIPS architecture; - PowerPC a
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9922-1
+
+---
+
+#### 4178. [Ubuntu] USN-9921-1: Linux kernel vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Network drivers; - Ext4 file system; - JFS file system; (CVE-2022-49349, CVE-2025-39743, CVE-2026-68121)
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9921-1
+
+---
+
+#### 4179. [Ubuntu] USN-9919-1: Linux kernel (Azure) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - Network drivers; - JFS file system; - Network file system (NFS) server daemon; - OCFS2 file system; - IPv6 networking; (CVE-2025-39743, CVE-2026-100081, CVE-2026-139281, CVE-2026-68121, CVE-2026-74350, CVE-2026-99362)
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9919-1
+
+---
+
+#### 4180. [Ubuntu] USN-9918-1: Linux kernel (AWS FIPS) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - Network drivers; - JFS file system; - Network file system (NFS) server daemon; - OCFS2 file system; - Bluetooth subsystem; - IPv6 networking; (CVE-2023-53305, CVE-2025-39743, CVE-2026-100041, CVE-
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9918-1
+
+---
+
+#### 4181. [Ubuntu] USN-9916-1: libheif regression
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+USN-7952-1 fixed vulnerabilities in libheif. That fix was incomplete due to overlay copies that were not bounded to both image planes, resulting in out-of-bounds reads and writes. This update fixes the problem. We apologize for the inconvenience. Original advisory details: It was discovered that libheif did not correctly handle certain memory operations. An attacker could possibly use this issue t
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9916-1
 
 ---
