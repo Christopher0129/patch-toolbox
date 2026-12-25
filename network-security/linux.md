@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4494**
+**总计条目 / Total entries: 4495**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63392,5 +63392,17 @@ USN-7952-1 fixed vulnerabilities in libheif. That fix was incomplete due to over
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9916-1
+
+---
+
+#### 4495. [Ubuntu] USN-9926-1: Anacron vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Charlie Schaezlein discovered that Anacron contained a hidden backdoor in code that verified job script hashes. A local attacker could possibly use this issue to execute arbitrary code as an administrator.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9926-1
 
 ---
