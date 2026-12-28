@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4182**
+**总计条目 / Total entries: 4184**
 
 > 技术细节（漏洞描述、补丁信息等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, patch info) remain in original language for accuracy; structural text is bilingual.
@@ -74086,5 +74086,37 @@ Run 'apt update && apt upgrade' to apply security patches.
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9926-1
+
+---
+
+#### 4183. [Ubuntu] USN-9929-1: curl regression
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+USN-8670-2 and USN-8487-1 fixed vulnerabilities in curl. Those updates contained incomplete fixes: the CVE-2026-8932 fix for Ubuntu 22.04 LTS did not compare all client certificate settings when a connection was reused, and the CVE-2026-8286 fix for Ubuntu 24.04 LTS left connection reuse unchecked for transfers that may upgrade to TLS via STARTTLS. This update fixes the problem. Original advisory
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9929-1
+
+---
+
+#### 4184. [Ubuntu] USN-9928-1: Sudo vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+**受影响产品 / Affected Products**: Ubuntu
+
+**漏洞描述 / Description**:
+It was discovered that Sudo incorrectly handled the cleanup of command intercept closures when intercept mode was enabled. A local attacker could use this issue to cause Sudo to crash, leading to a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 25.10 and Ubuntu 26.04 LTS. (CVE-2026-155025) It was discovered that Sudo incor
+
+**补丁信息 / Patch Info**:
+Run 'apt update && apt upgrade' to apply security patches.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9928-1
 
 ---

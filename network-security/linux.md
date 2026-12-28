@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4495**
+**总计条目 / Total entries: 4497**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63404,5 +63404,29 @@ Charlie Schaezlein discovered that Anacron contained a hidden backdoor in code t
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9926-1
+
+---
+
+#### 4496. [Ubuntu] USN-9929-1: curl regression
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+USN-8670-2 and USN-8487-1 fixed vulnerabilities in curl. Those updates contained incomplete fixes: the CVE-2026-8932 fix for Ubuntu 22.04 LTS did not compare all client certificate settings when a connection was reused, and the CVE-2026-8286 fix for Ubuntu 24.04 LTS left connection reuse unchecked for transfers that may upgrade to TLS via STARTTLS. This update fixes the problem. Original advisory
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9929-1
+
+---
+
+#### 4497. [Ubuntu] USN-9928-1: Sudo vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Sudo incorrectly handled the cleanup of command intercept closures when intercept mode was enabled. A local attacker could use this issue to cause Sudo to crash, leading to a denial of service, or possibly execute arbitrary code. This issue only affected Ubuntu 22.04 LTS, Ubuntu 24.04 LTS, Ubuntu 25.10 and Ubuntu 26.04 LTS. (CVE-2026-155025) It was discovered that Sudo incor
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9928-1
 
 ---
