@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4497**
+**总计条目 / Total entries: 4502**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63428,5 +63428,65 @@ It was discovered that Sudo incorrectly handled the cleanup of command intercept
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9928-1
+
+---
+
+#### 4498. [Ubuntu] USN-9933-1: HTCondor vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in HTCondor. (LP: #2193503) It was discovered that HTCondor did not properly enforce restricted IDToken authorizations. An authenticated attacker could possibly use this issue to bypass authorization restrictions. This issue only affected Ubuntu 24.04 LTS. (CVE-2025-30093) It was discovered that HTCondor did not require pre-negotiated security sessions for D
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9933-1
+
+---
+
+#### 4499. [Ubuntu] USN-9932-1: CharLS vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that CharLS incorrectly handled custom coding parameters when processing JPEG-LS images. An attacker could possibly use a specially crafted image to cause an application using CharLS to expose sensitive information. Applications using certain encoding settings could also experience memory corruption.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9932-1
+
+---
+
+#### 4500. [Ubuntu] USN-9931-1: libjxl vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that libjxl did not properly clear decoder output state when processing multiple frames or reusing a decoder. If an application processed a specially crafted JPEG XL image, an attacker could possibly use this issue to cause a denial of service or execute arbitrary code with the application's privileges.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9931-1
+
+---
+
+#### 4501. [Ubuntu] USN-9930-1: rsyslog vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that rsyslog did not verify that a login session's terminal path referred to a terminal before writing messages to it. Under certain circumstances, an authenticated local user could possibly use this issue to cause rsyslog to overwrite files writable by the service, potentially altering system logs.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9930-1
+
+---
+
+#### 4502. [Ubuntu] USN-9927-1: SQLite vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that SQLite incorrectly handled certain NEAR queries in the FTS5 extension when a large page size was configured, leading to a heap buffer overflow. An attacker could possibly use this issue to cause SQLite to crash, resulting in a denial of service, or possibly execute arbitrary code. (CVE-2026-154739) It was discovered that SQLite incorrectly handled certain prefix queries in t
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9927-1
 
 ---
