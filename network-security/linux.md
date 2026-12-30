@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4502**
+**总计条目 / Total entries: 4508**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63488,5 +63488,77 @@ It was discovered that SQLite incorrectly handled certain NEAR queries in the FT
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9927-1
+
+---
+
+#### 4503. [Ubuntu] USN-9940-1: Linux kernel (Real-time) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - Ublk userspace block driver; - File systems infrastructure; - Overlay file system; - RxRPC session sockets; - User-space API (UAPI); - ARM32 architecture; - M68K architecture; - MIPS architecture;
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9940-1
+
+---
+
+#### 4504. [Ubuntu] USN-9939-1: Linux kernel (Real-time) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - Ublk userspace block driver; - File systems infrastructure; - Overlay file system; - Memory management; - RxRPC session sockets; - User-space API (UAPI); - ARM32 architecture; - M68K architecture;
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9939-1
+
+---
+
+#### 4505. [Ubuntu] USN-9938-1: Cry, Liquidsoap vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that ocaml-cry and Liquidsoap did not verify the identity of TLS servers when establishing HTTPS connections. An attacker could possibly use this issue to impersonate a server and expose sensitive information over the network. (LP: #2190919, LP: #2190920)
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9938-1
+
+---
+
+#### 4506. [Ubuntu] USN-9936-1: Graphviz vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that Graphviz did not properly handle constrained flat edges in the dot layout engine. An attacker could possibly use this issue to cause a crash or execute arbitrary code by persuading a user to process a specially crafted DOT graph. (CVE-2023-54428) It was discovered that Graphviz did not correctly account for the terminating NUL byte when sizing buffers for string canonicaliza
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9936-1
+
+---
+
+#### 4507. [Ubuntu] USN-9935-1: UKUI Control Center vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that UKUI Control Center did not properly validate the proxy host and port parameters of its setaptproxy D-Bus method. A local attacker could use this issue to inject arbitrary configuration into the apt.conf.d path and the profile.d path and execute arbitrary code as the administrator. (LP: #2160491)
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9935-1
+
+---
+
+#### 4508. [Ubuntu] USN-9934-1: cryptsetup vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that cryptsetup did not properly bound the length of volume keys in its OPAL self-encrypting drive support. An attacker could use this issue to cause a heap buffer overflow and execute arbitrary code or cause a denial of service as an administrator by persuading a user to open a specially crafted LUKS2 storage volume. This issue only affected Ubuntu 24.04 LTS, Ubuntu 26.04 LTS, a
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9934-1
 
 ---
