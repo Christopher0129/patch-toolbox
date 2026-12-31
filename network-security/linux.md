@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4508**
+**总计条目 / Total entries: 4511**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63560,5 +63560,41 @@ It was discovered that cryptsetup did not properly bound the length of volume ke
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9934-1
+
+---
+
+#### 4509. [Ubuntu] USN-9943-1: libbluray vulnerability
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that libbluray incorrectly handled certain malformed Blu-ray Disc clip information files. If a user were tricked into opening specially crafted Blu-ray media, an attacker could possibly use this issue to cause an application using libbluray to crash, resulting in a denial of service.
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9943-1
+
+---
+
+#### 4510. [Ubuntu] USN-9942-1: SoX vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that SoX did not properly manage memory when decoding certain MS ADPCM WAV files. If a user or automated system were tricked into processing a specially crafted WAV file, an attacker could possibly use this issue to cause a denial of service or possibly execute arbitrary code. (CVE-2026-111157) It was discovered that SoX did not properly manage memory when decoding certain VOC fi
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9942-1
+
+---
+
+#### 4511. [Ubuntu] USN-9941-1: libtirpc vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+It was discovered that libtirpc did not properly limit the number of entries decoded from portmapper responses. A remote attacker controlling a portmapper server could possibly use this issue to cause a denial of service in a client application. (CVE-2026-85977) It was discovered that libtirpc did not properly limit memory allocation when processing certain authenticated RPC requests. An authentic
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9941-1
 
 ---
