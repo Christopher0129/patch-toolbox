@@ -2,7 +2,7 @@
 
 **🔙 [返回总索引](index.md) | [Back to Index](index.md)**
 
-**总计条目 / Total entries: 4511**
+**总计条目 / Total entries: 4513**
 
 > 技术细节（漏洞描述、缓解方案等）保留原始语言以确保准确性，结构性文本提供中英双语。
 > Technical details (descriptions, mitigations) remain in original language for accuracy; structural text is bilingual.
@@ -63596,5 +63596,29 @@ It was discovered that libtirpc did not properly limit the number of entries dec
 
 **参考链接 / References**:
 - https://ubuntu.com/security/notices/USN-9941-1
+
+---
+
+#### 4512. [Ubuntu] USN-9944-1: Linux kernel (Raspberry Pi) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Duoming Zhou discovered that the Chelsio T4/T5/T6 Ethernet driver in the Linux kernel did not properly handle device removal, leading to a use- after-free vulnerability. A privileged local attacker could use this to cause a denial of service (system crash). (CVE-2023-4133) It was discovered that the ACPI subsystem in the Linux kernel did not properly manage locking when taking physical device node
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9944-1
+
+---
+
+#### 4513. [Ubuntu] USN-9940-2: Linux kernel (Raspberry Pi) vulnerabilities
+
+**严重程度 / Severity**: UPDATE
+
+**漏洞描述 / Description**:
+Several security issues were discovered in the Linux kernel. An attacker could possibly use these to compromise the system. This update corrects flaws in the following subsystems: - ARM64 architecture; - Ublk userspace block driver; - File systems infrastructure; - Overlay file system; - RxRPC session sockets; - User-space API (UAPI); - ARM32 architecture; - M68K architecture; - MIPS architecture;
+
+**参考链接 / References**:
+- https://ubuntu.com/security/notices/USN-9940-2
 
 ---
